@@ -12,4 +12,4 @@ tiktoken
 fastapi
 uvicorn
 requests
-langchain_huggingface
+langchain_huggingfaceflask
