@@ -14,3 +14,5 @@ uvicorn
 requests
 langchain_huggingface
 flask
+
+beautifulsoup4
